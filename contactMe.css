@@ -1,0 +1,347 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'sparten', sans-serif;
+}
+
+h1 {
+    font-size: 50px;
+    line-height: 54px;
+}
+
+p {
+    font-size: 16px;
+    color: #465b52;
+    margin: 15px 0 20px 0;
+}
+
+#section-p1 {
+    padding: 40px 80px;
+}
+
+#section-m1 {
+    margin: 40px 0;
+}
+
+body {
+    width: 100%;
+    display: inline;
+    background-color: #292727;
+}
+
+
+/*main ...................................*/
+
+.contact-me {
+    display: grid;
+    margin: 87px 0px;
+    height: 50rem;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+
+/* section 1 of main ...................*/
+
+#contact-me-content {
+    margin: 5px 9rem;
+    height: 39rem;
+    width: 25rem;
+    position: relative;
+    top: -3rem;
+}
+
+#chat-with-us {
+    position: relative;
+    top: 1.5rem;
+    left: -0.4rem;
+    margin: 5px 5px;
+    padding: 0px 5px;
+    height: 9rem;
+    width: 25rem;
+}
+
+#chat-with-us i {
+    position: relative;
+    left: -1rem;
+}
+
+#chat-with-us h3 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: start;
+    padding: 20px 10px;
+    position: relative;
+    left: 1rem;
+    color: #ff6b6b;
+}
+
+#chat-with-us p {
+    position: relative;
+    top: -1.5rem;
+    left: 3rem;
+    width: 16rem;
+    color: #fff;
+}
+
+#add i {
+    color: #fff;
+}
+
+#chat-with-us-social-links {
+    position: relative;
+    top: 7rem;
+    left: -2rem;
+}
+
+#chat-with-us-social-links ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#chat-with-us-social-links li {
+    list-style: none;
+}
+
+#chat-with-us-social-links a {
+    text-decoration: none;
+    font-size: 28px;
+    color: #fff;
+}
+
+
+/* section 2 ..............................*/
+
+#contact-me-content-form {
+    margin: 5px 0px;
+    height: 39rem;
+    width: 100%;
+    position: relative;
+    top: -3rem;
+    right: 5rem;
+}
+
+#contact-form {
+    margin: 5px 0rem;
+    height: 38rem;
+    width: 44rem;
+    position: relative;
+    left: 1.3rem;
+}
+
+#contact-form h1 {
+    margin: 1px 2rem;
+    font-size: 36px;
+    color: #ff6b6b;
+}
+
+#contact-form-input {
+    box-sizing: border-box;
+    margin: 1px 2rem;
+    height: 27.5rem;
+    position: relative;
+    left: 1rem;
+}
+
+#contact-form-input label {
+    display: inline-block;
+    justify-content: space-evenly;
+    justify-content: center;
+    position: relative;
+    top: 10px;
+}
+
+#contact-form-input input {
+    margin: 10px 2px;
+    padding: 0px 2px;
+    height: 2rem;
+    width: 38rem;
+}
+
+#contact-form-input textarea {
+    position: relative;
+    top: 1rem;
+    left: 0.2rem;
+    height: 3rem;
+    width: 38rem;
+    font-size: 20px;
+}
+
+#contact-form-input button {
+    position: relative;
+    top: 3rem;
+    left: 0.3rem;
+    width: 38rem;
+    font-size: 20px;
+    border-radius: 10px;
+    color: #ff6060;
+    background-color: #292727;
+    border: 2px solid #ff6060;
+    cursor: pointer;
+    height: auto;
+    padding: 0.5rem
+}
+
+
+/* Responsivvveeeeeeeeee */
+
+@media (max-width: 767px) {
+    h1 {
+        font-size: 36px;
+        line-height: 40px;
+        font-weight: bold;
+        text-align: center;
+        color: #ff6b6b;
+        margin-bottom: 20px;
+    }
+    #contact-me {
+        grid-template-columns: 1fr;
+    }
+    #contact-me-content {
+        margin: 5px 2rem;
+        width: 100%;
+        height: auto;
+        top: 0rem;
+    }
+    #contact-form {
+        margin: 5px 2rem;
+        width: 100%;
+        height: auto;
+        top: 0rem;
+    }
+    #contact-form-input input {
+        width: 21rem
+    }
+    #contact-form-input textarea {
+        width: 100%;
+    }
+    #contact-form-input button {
+        width: 95%;
+    }
+    #contact-me-content::before {
+        left: 20px;
+        top: 0px;
+        height: 100%;
+        border-left: 2px solid #ff6b6b;
+        border-top: none;
+    }
+    #chat-with-us {
+        max-width: calc(100% - 60px);
+        left: 0px;
+        top: 0px;
+        width: 100%;
+        margin: 0px 0px;
+        padding: 10px 20px;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        text-align: left;
+        background-color: #3a3838;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+        padding-top: 20px;
+        padding-left: 20px;
+        padding-right: 20px;
+        box-sizing: border-box;
+        transition: background-color 0.3s ease;
+        margin-top: 20px;
+        margin-left: 10px;
+    }
+    #chat-with-us::before {
+        display: none;
+        content: "";
+        position: absolute;
+        left: -8px;
+        top: 20px;
+        width: 0;
+        height: 0;
+        border-top: 8px solid transparent;
+        border-bottom: 8px solid transparent;
+        border-right: 8px solid #ff6b6b;
+        z-index: 1;
+        transition: border-right-color 0.3s ease;
+        pointer-events: none;
+    }
+    .navbar {
+        height: auto;
+        padding: 0.5rem 1rem;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        position: fixed;
+        width: 100%;
+        z-index: 999;
+    }
+    .nav-elements {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    #logo {
+        position: relative;
+        top: -1rem;
+        padding: 0;
+        margin: 0;
+    }
+    #nav-tabs {
+        position: relative;
+        top: 00.1;
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+    #nav-tabs ul {
+        width: 100%;
+        flex-direction: column;
+    }
+    #nav-tabs ul li {
+        padding: 8px 10px;
+        width: 100%;
+    }
+    #cv-btn {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .navbar {
+        height: auto;
+        padding: 0.5rem 1rem;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        position: fixed;
+        width: 100%;
+        z-index: 999;
+    }
+    .nav-elements {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    #logo {
+        position: relative;
+        top: -1rem;
+        padding: 0;
+        margin: 0;
+    }
+    #nav-tabs {
+        position: relative;
+        top: 00.1;
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+    #nav-tabs ul {
+        flex-direction: column;
+        width: 100%;
+        align-items: flex-start;
+        justify-content: flex-start;
+        margin-left: -10px;
+    }
+    #nav-tabs ul li {
+        padding: 8px 10px;
+        width: 100%;
+    }
+    #cv-btn {
+        display: none;
+    }
+}
